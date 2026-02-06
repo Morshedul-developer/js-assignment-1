@@ -26,9 +26,10 @@ function gonoVote(array) {
     }
 }
 
-// const result = gonoVote(["ha", "na", "ha", "na"]);
+const result = gonoVote(["ha", "na", "ha", "na"]);
 // const result = gonoVote(["ha", "na", "na"]);
 // const result = gonoVote(["ha", "ha", "ha", "na"]);
 // const result = gonoVote("ha, na");
-const result = gonoVote(12345);
+// const result = gonoVote(12345);
+// const result = gonoVote();
 console.log(result);

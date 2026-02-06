@@ -1,6 +1,6 @@
 function  analyzeText(str) {
     
-    if(typeof str !== "string" || str === "") {
+    if(typeof str !== "string" || str.length === 0) {
         return "Invalid";
     }
 
@@ -26,6 +26,6 @@ function  analyzeText(str) {
 // const result = analyzeText(12345);
 // const result = analyzeText("Programming is fun");
 // const result = analyzeText("A quick brown fox");
-// const result = analyzeText("");
-const result = analyzeText();
+const result = analyzeText("");
+// const result = analyzeText();
 console.log(result);
